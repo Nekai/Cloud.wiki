@@ -1,3 +1,7 @@
+---
+> **Please feel free to edit this as necessary, I am sure i missed things and are many things we will need in the future**
+---
+
 What we wish to achieve with this repo
 =======================================
   
